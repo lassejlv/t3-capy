@@ -2,12 +2,21 @@
 
 Two themes for T3 Code with a dithered fjord on the start page, a compact chat composer, and an animated capybara in the empty side panel.
 
+## Previews
+
+| Capy Dark | Capy Light |
+| :---: | :---: |
+| [![Capy Dark start page with the dithered fjord and project picker](screenshots/dark-start.png)](screenshots/dark-start.png?raw=1) | [![Capy Light start page with the dithered fjord and project picker](screenshots/light-start.png)](screenshots/light-start.png?raw=1) |
+| [![Capy Dark chat with the compact composer and capybara side panel](screenshots/dark-chat.png)](screenshots/dark-chat.png?raw=1) | [![Capy Light chat with the compact composer and capybara side panel](screenshots/light-chat.png)](screenshots/light-chat.png?raw=1) |
+
+These previews use the published themes in a sample layout with fictional projects and messages. Select an image to open it at full size.
+
+## Install
+
 | Theme | Theme file | Matching background |
 | --- | --- | --- |
 | Capy Dark | [capy-dark.json](themes/capy-dark.json) | [capy-dark.png](themes/capy-dark.png) |
 | Capy Light | [capy-light.json](themes/capy-light.json) | [capy-light.png](themes/capy-light.png) |
-
-## Install
 
 1. Download the repository ZIP and extract it.
 2. Copy one or both pairs of files from `themes/` into `~/.t3/userdata/themes/`. Create the directory if needed. Back up any files with matching names first.
